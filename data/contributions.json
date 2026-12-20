@@ -1,44 +1,9 @@
 {
   "username": "arslanbasharat-o-o",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "total": 1281,
   "daily_total": 1281,
   "days": [
-    {
-      "date": "2025-12-14",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-21",
       "level": 0,
@@ -1858,6 +1823,11 @@
       "date": "2026-12-19",
       "level": 1,
       "count": 1
+    },
+    {
+      "date": "2026-12-20",
+      "level": 0,
+      "count": 0
     }
   ]
 }

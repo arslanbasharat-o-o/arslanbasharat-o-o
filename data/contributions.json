@@ -1,6 +1,6 @@
 {
   "username": "arslanbasharat-o-o",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "total": 1430,
   "daily_total": 1430,
   "days": [
@@ -1853,6 +1853,11 @@
       "date": "2027-01-01",
       "level": 1,
       "count": 4
+    },
+    {
+      "date": "2027-01-02",
+      "level": 0,
+      "count": 0
     }
   ]
 }
